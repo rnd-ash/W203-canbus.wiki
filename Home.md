@@ -36,11 +36,16 @@ Currently, the following metrics are supported, and can be cycled through using 
 * Speed (MPH)
 * Engine RPM
 * Engine coolant temperature
+* Engine Torque (NM) ESTIMATE
+* Engine BHP ESTIMATE
+
+### About BHP / Torque calculations
+Currently, Only using RPM of engine, weight of the car and Speed differences to estimate these readings. So it may not be 100% accurate!
 
 
 The following sensors can be accessed but currently have not been programmed into the UI (AKA TODO):
-* Torque reading (Calculated based on RPM + HP)
-* HP reading (Calculated using acceleration and weight of the vehicle)
+* ~~Torque reading (Calculated based on RPM + HP)~~
+* ~~HP reading (Calculated using acceleration and weight of the vehicle)~~
 * Interior temperature sensor
 * Transmission oil temperature
 * Current gear of transmission (when in sport / comfort mode)
